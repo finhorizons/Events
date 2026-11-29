@@ -35,7 +35,9 @@ Upcoming seminars and registration: [finhorizons.org](https://finhorizons.org). 
 
 ## Reading Group
 
-Coming soon. See [`reading-group/`](./reading-group).
+| # | Date | Presenters | Topic | Materials |
+|---|------|------------|-------|-----------|
+| 01 | 2026-11-21 | Qingren Yao, Eindhoven University of Technology · Yudi Zhang, Delft University of Technology | World Models: How AI Agents Learn the Rules of Their Environment | [Slides: Qingren Yao](./reading-group/2026-11-21_World_Models/Qingren_Yao_World_Models_A_Tutorial_from_an_Agent_Centric_Perspective.pdf) · [Slides: Yudi Zhang](./reading-group/2026-11-21_World_Models/Yudi_Zhang_Dream_to_Control_Learning_Behaviors_by_Latent_Imagination.pdf) · [Recording](https://www.youtube.com/watch?v=7QgjLU_LJLw) · [Details](./reading-group/2026-11-21_World_Models/) |
 
 ## Community Events
 
